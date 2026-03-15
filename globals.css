@@ -1,0 +1,61 @@
+/* app/globals.css */
+/* ════════════════════════════════════════
+   DEEN AI — Global Styles
+   Islamic Green + Gold Design System
+════════════════════════════════════════ */
+
+:root {
+  --green-deep:    #071a0e;
+  --green-dark:    #0a2e1a;
+  --green-mid:     #0f4a2a;
+  --green-rich:    #145e34;
+  --green-accent:  #1a7a42;
+  --green-light:   #2da05a;
+  --gold-deep:     #8b6914;
+  --gold-mid:      #c49a1e;
+  --gold:          #e8b923;
+  --gold-light:    #f5cf6b;
+  --gold-pale:     #fdf0c0;
+  --cream:         #fdf8ef;
+  --cream-dark:    #f5edd8;
+  --text-dark:     #1a1208;
+  --white:         #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+  background: var(--green-deep);
+  font-family: 'Tajawal', sans-serif;
+  color: var(--cream);
+}
+
+/* Scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(232,185,35,0.15) transparent;
+}
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(232,185,35,0.2);
+  border-radius: 4px;
+}
+
+/* Selection */
+::selection {
+  background: rgba(232,185,35,0.25);
+  color: var(--cream);
+}
+
+/* Arabic/Urdu font override */
+[lang="ar"], [lang="ur"], [dir="rtl"] {
+  font-family: 'Amiri', 'Scheherazade New', serif;
+}
